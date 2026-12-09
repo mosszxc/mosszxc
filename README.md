@@ -1,46 +1,27 @@
-## Mikhail Kim · AI-fluent performance marketer
+## Михаил Ким · Руководитель отдела маркетинга (performance)
 
-5 years running performance teams. Last 2 years building production AI systems that do the work I used to manage people for.
+6 лет в performance: от специалиста по рекламе (2020) до Team Lead команды 7. Бюджеты до 12 млн ₽/мес. English C1, китайский B1. МГИМО, бизнес-информатика (2025–2027).
 
-### What I do
+Три кейса: итог в заголовке, ниже — что было и что сделал.
 
-`Performance marketing` `Paid social / search` `Attribution & LTV` `Creative testing at scale` `Agent systems for marketing ops`
+### 1. B2B SaaS, Asocks (прокси для веб-аналитики) · 12.2023–11.2024 · Marketing Team Lead
+**За 6 месяцев: база пользователей +30%, квартальная выручка +16 млн ₽, рентабельность +20%. Команда 2 → 7, бюджет 2 → 4 млн ₽/мес.**
+- **Было:** плановую цену клиента считали средней по каналам, дорогие каналы урезали.
+- **Сделал:** когортный отчёт на SQL — окупаемость каждой месячной когорты по валовой прибыли: дорогие B2B-каналы окупались быстрее дешёвых → поднял плановую цену клиента и бюджет с 2 до 4 млн ₽/мес; нанял 5 человек за 6 месяцев (тестовое «соберите кампанию в кабинете»); еженедельный разбор качества лидов с продажами.
+- **Сделал бы иначе:** когда команда выросла с 2 до 7, раздавал задачи в чате и смотрел результат раз в месяц — неделю кампании шли с битой разметкой. Сначала ответственный и чек-лист, потом масштаб.
 
-### Stack
+### 2. Международный партнёрский маркетинг · 11.2024–12.2025 · Team Lead, команда 3
+**ROI +55% за 4 месяца: месячная прибыль примерно с 60 до 130 тыс. $. Бюджет 8–12 млн ₽/мес.**
+- **Сделал:** карточка гипотезы с прогнозом ROI до запуска, оценка ICE / RICE, разбор раз в неделю, правила остановки заданы заранее — 30+ A/B-тестов, 12 подтвердились; вырастил 3 junior до middle — онбординг с 6 до 2 недель.
+- **Сделал бы иначе:** связку с ROI больше 100% поднял втрое за день — за три дня ушла в минус. Теперь не больше +20–30% в день, пороги остановки — до запуска.
 
-**Marketing:** Meta Ads · Google Ads · Telegram Ads · VK Реклама · Яндекс.Директ · Keitaro · attribution modeling · LTV / CAC payback · A/B testing · cohort analysis
+### 3. Бренд на Wildberries, импорт из Китая · 01.2022–10.2023 · Performance Marketing Manager
+**Себестоимость −28%; ROAS 3–4, ДРР 20–25% в новых кампаниях.** Выручка ~1,2 млн ₽/мес, валовая маржа ~45%.
+- **Было:** закупка через посредника.
+- **Сделал:** юнит-экономика по каждому SKU; реклама на WB, Ozon и Яндекс Маркете; прямая фабрика вместо посредника (переговоры на китайском, оплата 30/70); ставки и отчётность на Python через API MPStat.
 
-**Engineering (built through Claude Code):** Python · TypeScript · Claude API · LangGraph · Temporal · MCP · pgvector · FastAPI · Supabase
+### Автоматизация
+Отчёты и разбор рекламы автоматизирую на Python и нейросетях: [marketing-intelligence-agent](https://github.com/mosszxc/marketing-intelligence-agent) — вопрос о маркетинге обычным языком → отчёт аналитика.
 
-### Featured projects
-
-- **[Rubick](https://github.com/mosszxc/Rubick)** · creative-testing decision engine. FastAPI + Temporal + Supabase. Thompson Sampling bandit allocation, 4-call LLM decomposition (Schwartz/Brown DR framework), auto fatigue gates (CTR drop >20% / CPA rise >15% / win-rate <20%). 2,340 commits over 2 months. R&D, MIT.
-- **[marketing-intelligence-agent](https://github.com/mosszxc/marketing-intelligence-agent)** · LangGraph 4-agent (Supervisor → Analytics / Research → Report). Natural-language marketing question → analyst report. 92% routing accuracy on 12 ground-truth queries, 129 tests (114 pytest + 15 Vitest), HITL via `interrupt_before`. Replaces ~2 hours of manual analyst work per query.
-- **[GenomAI](https://github.com/mosszxc/GenomAI)** · autonomous creative-decision system for paid-social media buying. Temporal Cloud (11 workflows) + FastAPI + Supabase + Keitaro. Auto-detects winning creative combinations, scales budget, manages audience fatigue.
-- **[grimoire](https://github.com/mosszxc/grimoire)** · Graph RAG knowledge base for competitive / creative research. pgvector + Whisper GPU + MCP server (15 tools) so Claude Code can query it directly. Compresses competitor brief work from hours to minutes.
-
-### Background
-
-5 years performance marketing, vertical growth from specialist to Team Lead:
-
-- **Asocks** (B2B SaaS / proxy infra) · Marketing Team Lead, team of 7. Budget 2 → 4M ₽/mo, +30% MAU, +20% margin.
-- **International CPA / media buying** · Team Lead, team of 3. Budget 8-12M ₽/mo. ROI +55% in 4 months through ICE/RICE creative testing.
-- **Independent e-commerce** (2020-2023) · Shopify US/EU dropshipping → Wildberries private label (China import → WB Promotion, ROAS 3-4). Where the English C1 and Chinese B1 come from.
-
-Now: independent performance consulting + Rubick flagship R&D on creative-testing decision engines.
-
-### How I work with AI
-
-I'm a marketer who ships systems through Claude Code, not a hand-coder. I design agent architectures, prompt chains, state machines, and trade-offs. Claude writes the code. 3,679+ commits across 7 public repos back this — including Rubick at 2,340 commits over 2 months.
-
-The marketing work I now ship is *systems*, not campaigns: prompt libraries, MCP skills, multi-agent workflows, evaluation harnesses. Same instinct that scaled ad accounts to 12M ₽/mo, now applied to the tooling that runs them.
-
-### Education & languages
-
-- MSc in AI @ MGIMO University (2025-2027, in progress)
-- BSc Marketing Management @ RANEPA (2025)
-- English C1 · Chinese B1 · Russian (native)
-
-### Contact
-
+### Контакты
 [Telegram](https://t.me/mosszxc) · mkimzxc@gmail.com
